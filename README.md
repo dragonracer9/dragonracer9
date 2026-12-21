@@ -1,7 +1,7 @@
 ### Hi there 👋, I'm Mithrandir
 - I’m currently learning both embedded systems development in C and Rust. Also a lot of ML stuff, especially in the field of 3D vision.
 - I am working on
-  - Distributed control of a system of drones on the basis of [DVM-SLAM](https://proroklab.github.io/DVM-SLAM/) and [$D^2$SLAM](https://arxiv.org/html/2211.01538v4)
+  - Distributed control of a system of drones on the basis of [DVM-SLAM](https://proroklab.github.io/DVM-SLAM/) and [D2SLAM](https://arxiv.org/html/2211.01538v4)
   - A flexible and extensible physics simulator to mess around with various dynamical systems and controllers
 <!-- - (Aside from this, I am working on porting Doom (the original) to STM32-L47 with a 3x4 pixel LED matrix as the world's most unplayable game.) This is on backburner untill I've finished my degree.
 -->
